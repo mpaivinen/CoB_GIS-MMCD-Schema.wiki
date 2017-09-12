@@ -1,0 +1,1 @@
+https://www.burnaby.ca/Doing-Business/Business-With-Burnaby/Asset-Identification-Drawings-and-Payment-Requirements/Projects-To-Be-Delivered-After-January-1--2016.html
